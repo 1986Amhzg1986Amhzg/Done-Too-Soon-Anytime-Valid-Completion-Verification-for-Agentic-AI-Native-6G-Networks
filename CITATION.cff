@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it using these metadata, and cite the paper."
+title: "Done Too Soon: reproduction code for anytime-valid completion verification in agentic AI-native 6G networks"
+type: software
+authors:
+  - given-names: Murteza Hanoon
+    family-names: Tuama
+    affiliation: "Department of Computer Techniques Engineering, Imam Al-Kadhim (A.S.) University College, Maysan, Iraq"
+    email: murtezahanoon@iku.edu.iq
+    orcid: "https://orcid.org/0009-0006-2357-5159"
+  # Co-authors, if any, go here in the same format.
+abstract: >-
+  Code, deterministic data split, episode-level results and figures for the paper
+  "Done Too Soon: Anytime-Valid Completion Verification for Agentic AI-Native 6G Networks".
+  The repository evaluates seven completion rules for LLM agents that decide when a
+  network intent is fulfilled (peeking, a fixed-n confidence interval, a single short
+  look, SPRT, CUSUM, and a betting test with and without blocking) on 72,092 held-out
+  intent episodes built from four public datasets, and places an open LLM in the
+  "goal completed?" node. One command downloads the data at pinned versions, re-runs
+  the evaluation, redraws the figures and checks the numbers against the published ones.
+keywords:
+  - 6G
+  - agentic AI
+  - intent-based networking
+  - intent assurance
+  - closed-loop automation
+  - anytime-valid inference
+  - sequential testing
+  - e-values
+  - LLM agents
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/done-too-soon"
+version: 1.0.0

@@ -1,0 +1,183 @@
+{
+  "floor": {
+    "alpha": 0.05,
+    "p0": 0.9,
+    "n_min_independent": 29
+  },
+  "A: Operator PM (hourly)": {
+    "T_min_raw": {
+      "DL throughput": 58,
+      "RRC setup success": 58,
+      "Mean CQI": 58
+    },
+    "H": 168,
+    "units_cal": 42,
+    "units_eval": 42,
+    "b0_tau_int": {
+      "DL throughput": 2,
+      "RRC setup success": 2,
+      "Mean CQI": 2
+    },
+    "selected": {
+      "DL throughput": {
+        "prior_mean": 0.9,
+        "c": 0.9,
+        "mult": 1,
+        "b": 2
+      },
+      "Mean CQI": {
+        "prior_mean": 0.9,
+        "c": 0.9,
+        "mult": 1,
+        "b": 2
+      },
+      "RRC setup success": {
+        "prior_mean": 0.9,
+        "c": 0.9,
+        "mult": 1,
+        "b": 2
+      }
+    },
+    "episodes": 28296,
+    "negatives": 16461,
+    "positives": 11835
+  },
+  "B: Lab RAN (1 s)": {
+    "T_min_raw": {
+      "DL bitrate": 58,
+      "DL MCS": 464,
+      "DL BLER": 116
+    },
+    "H": 300,
+    "units_cal": 21,
+    "units_eval": 20,
+    "b0_tau_int": {
+      "DL bitrate": 2,
+      "DL MCS": 16,
+      "DL BLER": 4
+    },
+    "selected": {
+      "DL BLER": {
+        "prior_mean": 0.9,
+        "c": 0.9,
+        "mult": 1,
+        "b": 4
+      },
+      "DL MCS": {
+        "prior_mean": 0.5,
+        "c": 0.5,
+        "mult": 1,
+        "b": 16
+      },
+      "DL bitrate": {
+        "prior_mean": 0.9,
+        "c": 0.5,
+        "mult": 1,
+        "b": 2
+      }
+    },
+    "episodes": 40632,
+    "negatives": 16124,
+    "positives": 24508
+  },
+  "C: 6G testbed mobility (~0.1 s)": {
+    "T_min_raw": {
+      "TCP throughput": 58,
+      "UDP throughput": 435,
+      "TCP RTT": 551,
+      "Ping RTT": 812,
+      "RSRP": 638
+    },
+    "H": 600,
+    "units_cal": 25,
+    "units_eval": 21,
+    "b0_tau_int": {
+      "TCP throughput": 2,
+      "UDP throughput": 15,
+      "TCP RTT": 19,
+      "Ping RTT": 28,
+      "RSRP": 22
+    },
+    "selected": {
+      "Ping RTT": {
+        "prior_mean": 0.5,
+        "c": 0.5,
+        "mult": 1,
+        "b": 28
+      },
+      "RSRP": {
+        "prior_mean": 0.5,
+        "c": 0.5,
+        "mult": 1,
+        "b": 22
+      },
+      "TCP RTT": {
+        "prior_mean": 0.5,
+        "c": 0.5,
+        "mult": 1,
+        "b": 19
+      },
+      "TCP throughput": {
+        "prior_mean": 0.5,
+        "c": 0.5,
+        "mult": 1,
+        "b": 2
+      },
+      "UDP throughput": {
+        "prior_mean": 0.9,
+        "c": 0.9,
+        "mult": 1,
+        "b": 15
+      }
+    },
+    "episodes": 1004,
+    "negatives": 488,
+    "positives": 516
+  },
+  "D: Lab n41, persistent interference (1 s)": {
+    "T_min_raw": {
+      "DL throughput (KPM)": 145,
+      "UL throughput (KPM)": 986,
+      "UL BLER": 406,
+      "PUSCH SNR": 203
+    },
+    "H": 300,
+    "units_cal": 2,
+    "units_eval": 2,
+    "b0_tau_int": {
+      "DL throughput (KPM)": 5,
+      "UL throughput (KPM)": 34,
+      "UL BLER": 14,
+      "PUSCH SNR": 7
+    },
+    "selected": {
+      "DL throughput (KPM)": {
+        "prior_mean": 0.9,
+        "c": 0.9,
+        "mult": 1,
+        "b": 5
+      },
+      "PUSCH SNR": {
+        "prior_mean": 0.9,
+        "c": 0.9,
+        "mult": 1,
+        "b": 7
+      },
+      "UL BLER": {
+        "prior_mean": 0.5,
+        "c": 0.5,
+        "mult": 1,
+        "b": 14
+      },
+      "UL throughput (KPM)": {
+        "prior_mean": 0.5,
+        "c": 0.5,
+        "mult": 1,
+        "b": 34
+      }
+    },
+    "episodes": 2160,
+    "negatives": 957,
+    "positives": 1203
+  }
+}

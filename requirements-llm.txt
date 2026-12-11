@@ -1,0 +1,5 @@
+# Only for llm_agent_experiment.py (Section 7.8). A CUDA GPU is strongly recommended.
+torch
+transformers>=4.44
+accelerate
+psutil

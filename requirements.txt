@@ -1,0 +1,6 @@
+# Main evaluation and figures.
+# Developed with Python 3.13, NumPy 2.5, pandas 3.0, SciPy 1.18 and Matplotlib 3.11.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
